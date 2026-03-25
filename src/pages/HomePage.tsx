@@ -26,17 +26,17 @@ export default function HomePage() {
           height={80}
         />
       </div>
-      <h2 className="home-page__heading">Enter your ID to start</h2>
+      <h2 className="home-page__heading">Enter your name to start</h2>
       <form onSubmit={handleSubmit} className="home-page__form">
         <label htmlFor="player-id" className="home-page__label">
-          ID
+          Name
         </label>
         <input
           id="player-id"
           type="text"
           value={id}
           onChange={(e) => setId(e.target.value)}
-          placeholder="Your ID"
+          placeholder="Your name"
           className="home-page__input"
           autoFocus
         />
