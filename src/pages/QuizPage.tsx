@@ -171,17 +171,6 @@ export default function QuizPage() {
           Previous
         </DecoButton>
 
-        <button
-          type="button"
-          className="quiz-page__start-over"
-          onClick={() => {
-            resetQuiz();
-            navigate('/');
-          }}
-        >
-          Start over
-        </button>
-
         {currentIndex < questions.length - 1 ? (
           <DecoButton
             variant="primary"
@@ -198,6 +187,17 @@ export default function QuizPage() {
             {submitting ? 'Submitting…' : 'Submit'}
           </DecoButton>
         )}
+
+        <button
+          type="button"
+          className="quiz-page__start-over"
+          onClick={() => {
+            resetQuiz();
+            navigate('/');
+          }}
+        >
+          Start over
+        </button>
       </div>
 
       {submitError && (
