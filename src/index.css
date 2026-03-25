@@ -1,0 +1,49 @@
+:root {
+  --color-bg: #f5f0e8;
+  --color-bg-panel: #fffef9;
+  --color-text: #2c1810;
+  --color-text-muted: #5c4a3a;
+  --color-accent: #b8860b;
+  --color-accent-dark: #8b6914;
+  --color-border: #2c1810;
+  --color-border-light: #c4b5a0;
+  --color-success: #2d5a27;
+  --color-error: #8b2942;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Source Sans 3", system-ui, sans-serif;
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-xxl: 3rem;
+  --radius: 2px;
+  --border-width: 2px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}

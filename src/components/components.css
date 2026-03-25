@@ -1,0 +1,161 @@
+/* AppShell - Art Deco layout */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+}
+
+.app-shell__header {
+  border-bottom: var(--border-width) solid var(--color-border);
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.app-shell__header-line {
+  flex: 1;
+  height: 0;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.app-shell__title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--color-text);
+}
+
+.app-shell__main {
+  flex: 1;
+  padding: var(--spacing-xl);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.app-shell__panel {
+  position: relative;
+  width: 100%;
+  max-width: 42rem;
+  background: var(--color-bg-panel);
+  border: var(--border-width) solid var(--color-border);
+  padding: var(--spacing-xl);
+  box-shadow: 4px 4px 0 var(--color-border-light);
+}
+
+.app-shell__panel::before,
+.app-shell__panel::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: var(--color-accent);
+  border-style: solid;
+  border-width: 0;
+}
+
+.app-shell__panel::before {
+  top: 4px;
+  left: 4px;
+  border-top-width: 2px;
+  border-left-width: 2px;
+}
+
+.app-shell__panel::after {
+  bottom: 4px;
+  right: 4px;
+  border-bottom-width: 2px;
+  border-right-width: 2px;
+}
+
+/* DecoButton */
+.deco-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0 var(--spacing-lg);
+  min-width: 9rem;
+  height: 2.75rem;
+  border: var(--border-width) solid var(--color-border);
+  background: var(--color-bg-panel);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.deco-button__inner {
+  position: relative;
+}
+
+.deco-button:hover:not(:disabled) {
+  background: var(--color-border-light);
+}
+
+.deco-button:active:not(:disabled) {
+  box-shadow: inset 2px 2px 0 var(--color-border);
+}
+
+.deco-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.deco-button--primary {
+  background: var(--color-accent);
+  color: var(--color-bg-panel);
+  border-color: var(--color-accent-dark);
+}
+
+.deco-button--primary:hover:not(:disabled) {
+  background: var(--color-accent-dark);
+  color: var(--color-bg-panel);
+}
+
+.deco-button--secondary {
+  border-color: var(--color-accent);
+  color: var(--color-accent-dark);
+}
+
+.deco-button--secondary:hover:not(:disabled) {
+  background: rgba(184, 134, 11, 0.12);
+}
+
+.deco-button--ghost {
+  border-color: var(--color-border);
+  background: var(--color-bg-panel);
+}
+
+.deco-button--ghost:hover:not(:disabled) {
+  background: rgba(44, 24, 16, 0.06);
+}
+
+/* QuestionCard - Art Deco frame */
+.question-card {
+  position: relative;
+  border: var(--border-width) solid var(--color-border);
+  padding: var(--spacing-xs);
+  background: linear-gradient(135deg, var(--color-bg-panel) 0%, var(--color-bg) 100%);
+}
+
+.question-card::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  right: 6px;
+  height: 0;
+  border-top: 1px solid var(--color-accent);
+  opacity: 0.5;
+}
+
+.question-card__frame {
+  border: 1px solid var(--color-border-light);
+  padding: var(--spacing-lg);
+  background: var(--color-bg-panel);
+}
