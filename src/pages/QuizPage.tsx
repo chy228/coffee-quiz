@@ -163,14 +163,6 @@ export default function QuizPage() {
       </QuestionCard>
 
       <div className="quiz-page__nav">
-        <DecoButton
-          variant="secondary"
-          onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-          disabled={currentIndex === 0}
-        >
-          Previous
-        </DecoButton>
-
         {currentIndex < questions.length - 1 ? (
           <DecoButton
             variant="primary"
@@ -187,6 +179,14 @@ export default function QuizPage() {
             {submitting ? 'Submitting…' : 'Submit'}
           </DecoButton>
         )}
+
+        <DecoButton
+          variant="secondary"
+          onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+          disabled={currentIndex === 0}
+        >
+          Previous
+        </DecoButton>
 
         <button
           type="button"
